@@ -1,0 +1,5 @@
+<svg width="800" height="500" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" fill="#9b59b6" />
+  <text x="400" y="250" font-family="Arial" font-size="48" text-anchor="middle" fill="white">Task Management App</text>
+  <text x="400" y="320" font-family="Arial" font-size="24" text-anchor="middle" fill="white">React | Redux | Firebase</text>
+</svg>

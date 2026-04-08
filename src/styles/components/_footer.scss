@@ -1,0 +1,121 @@
+.footer {
+  background-color: var(--footer-bg);
+  color: var(--footer-text);
+  padding: 3rem 0 1.5rem;
+  transition: background-color 0.3s ease, color 0.3s ease;
+
+  .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  &-content {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin-bottom: 2rem;
+
+    @media (max-width: $breakpoint-md) {
+      flex-direction: column;
+      gap: 2rem;
+    }
+  }
+
+  &-info {
+    flex: 1;
+    max-width: 350px;
+
+    &-logo {
+      font-size: 1.8rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+
+      span {
+        color: var(--secondary-color);
+      }
+    }
+
+    p {
+      margin-bottom: 1.5rem;
+      font-size: 0.9rem;
+      opacity: 0.8;
+    }
+  }
+
+  &-links {
+    display: flex;
+    gap: 3rem;
+
+    @media (max-width: $breakpoint-sm) {
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    &-column {
+      h3 {
+        font-size: 1.2rem;
+        margin-bottom: 1.2rem;
+        position: relative;
+
+        &::after {
+          content: '';
+          position: absolute;
+          bottom: -8px;
+          left: 0;
+          width: 30px;
+          height: 2px;
+          background-color: var(--secondary-color);
+        }
+      }
+
+      ul {
+        display: flex;
+        flex-direction: column;
+        gap: 0.8rem;
+
+        li a {
+          font-size: 0.9rem;
+          opacity: 0.8;
+          transition: all 0.3s ease;
+
+          &:hover {
+            opacity: 1;
+            color: var(--secondary-color);
+          }
+        }
+      }
+    }
+  }
+
+  &-social {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+
+    a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background-color: rgba(255, 255, 255, 0.1);
+      transition: all 0.3s ease;
+
+      &:hover {
+        background-color: var(--secondary-color);
+        transform: translateY(-3px);
+      }
+    }
+  }
+
+  &-bottom {
+    width: 100%;
+    text-align: center;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 0.9rem;
+    opacity: 0.7;
+  }
+}
